@@ -14,10 +14,10 @@
 		"@lapilli-ui/date": "workspace:*",
 		"@lapilli-ui/styles": "workspace:*",
 		"@lapilli-ui/tsconfig": "workspace:*",
-		"@storybook/addon-a11y": "10.5.3",
-		"@storybook/addon-docs": "10.5.3",
-		"@storybook/addon-links": "10.5.3",
-		"@storybook/react": "10.5.3",
+		"@storybook/addon-a11y": "10.6.2",
+		"@storybook/addon-docs": "10.6.2",
+		"@storybook/addon-links": "10.6.2",
+		"@storybook/react": "10.6.2",
 		"@types/lodash": "^4.17.0",
 		"@types/node": "^22.0.0",
 		"@types/react": "^19.0.0",
@@ -33,7 +33,7 @@
 		"@babel/preset-typescript": "^7.26.0",
 		"@emotion/babel-plugin": "^11.13.0",
 		"@storybook/addon-mcp": "^0.7.0",
-		"@storybook/react-webpack5": "10.5.3",
+		"@storybook/react-webpack5": "10.6.2",
 		"babel-loader": "^9.2.0"
 	}
 }
